@@ -3,7 +3,7 @@
 
   inputs = {
     flake-utils.url = "github:numtide/flake-utils";
-    nixpkgs.url = "github:coreyoconnor/nixpkgs/main";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     cmd-on-event = {
       url = "gitlab:coreyoconnor/cmd-on-event";
       inputs = {
