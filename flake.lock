@@ -8,11 +8,11 @@
         "scalino": "scalino"
       },
       "locked": {
-        "lastModified": 1791176108,
-        "narHash": "sha256-Efe/16OSjmO9qjD00ZQz3WXs+dxXCkN8lqwABuQAofI=",
+        "lastModified": 1791508152,
+        "narHash": "sha256-rl+g2N5I2jDOz0eEVF21HpIwnasCriyF61ykc7LmLYM=",
         "owner": "coreyoconnor",
         "repo": "cmd-on-event",
-        "rev": "02a2453ad86e1ec2d23424721a093554d38db3ea",
+        "rev": "5a3911dfdb9c4caf7e0087a12cf8c6cc06adbfca",
         "type": "gitlab"
       },
       "original": {
@@ -83,11 +83,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       },
       "original": {
@@ -114,11 +114,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1745041563,
-        "narHash": "sha256-1igGj3mBpYLqD6BzHteVTJuMp+kgEmzYbspmZyBfHBU=",
+        "lastModified": 1791652416,
+        "narHash": "sha256-6fnvFTw6WZcT6D6IOg8mKarBSTBLowjsoD8LCJSSMfQ=",
         "owner": "coreyoconnor",
         "repo": "nixpkgs",
-        "rev": "0c7a0aed0fcbb0cd2e0467911d8c3288687f6111",
+        "rev": "873a4b598496f2f557b1e3dc71192710fbef9f0d",
         "type": "github"
       },
       "original": {
@@ -145,17 +145,16 @@
       },
       "locked": {
         "dir": "packaging/nix",
-        "lastModified": 1790214523,
-        "narHash": "sha256-XL8DrcCAfL0QtydtqCFh4uC455BZ+SIYaqoXwzFPmZE=",
-        "owner": "coreyoconnor",
+        "lastModified": 1791458073,
+        "narHash": "sha256-ZgV+x8l3LLTiaxkNcQTpdNB6KwLLpBtVR/c4GyKhPUQ=",
+        "owner": "lolgab",
         "repo": "scalino",
-        "rev": "cb9273d064bc6858805b2c69a2c35caaa0611b48",
+        "rev": "74e1e52c89be420abef133124c5869b5b88766cd",
         "type": "github"
       },
       "original": {
         "dir": "packaging/nix",
-        "owner": "coreyoconnor",
-        "ref": "nix-flake-update",
+        "owner": "lolgab",
         "repo": "scalino",
         "type": "github"
       }
@@ -192,11 +191,11 @@
     },
     "systems_3": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
